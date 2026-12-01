@@ -17,6 +17,8 @@ venv/
 
 # Output and logs
 out/
+examples/output/*.xlsx
+examples/output/*.csv
 *.log
 
 # Editors / OS
